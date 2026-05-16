@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Currency Converter</title>
+    <!-- Use Outfit font for a modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1><i class="fa-solid fa-earth-americas"></i> Converter</h1>
+            <p>Live exchange rates</p>
+        </header>
+
+        <main>
+            <div class="amount-group">
+                <label for="amount">Amount</label>
+                <div class="input-container">
+                    <span class="currency-symbol" id="from-symbol">$</span>
+                    <input type="number" id="amount" value="1" min="0" step="any">
+                </div>
+            </div>
+
+            <div class="conversion-group">
+                <div class="currency-selector">
+                    <label for="from-currency">From</label>
+                    <div class="select-wrapper">
+                        <img id="from-flag" src="https://flagcdn.com/w40/us.png" alt="flag">
+                        <select id="from-currency"></select>
+                    </div>
+                </div>
+
+                <button class="swap-btn" id="swap-btn" aria-label="Swap currencies" title="Swap currencies">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                </button>
+
+                <div class="currency-selector">
+                    <label for="to-currency">To</label>
+                    <div class="select-wrapper">
+                        <img id="to-flag" src="https://flagcdn.com/w40/in.png" alt="flag">
+                        <select id="to-currency"></select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-container">
+                <p class="rate-info" id="rate-info">1 USD = 0.00 INR</p>
+                <h2 class="converted-amount" id="converted-amount">0.00</h2>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
